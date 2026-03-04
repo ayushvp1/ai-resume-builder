@@ -1,0 +1,6 @@
+flask
+gunicorn
+spacy==3.7.2
+scikit-learn
+python-docx
+reportlab
